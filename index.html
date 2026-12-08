@@ -253,5 +253,65 @@ window.addEventListener("resize",()=>{
 .casa-6{left:900px}
 .casa-7{left:1070px}
 </style>
+  <button id="botaoConstruir" onclick="construirCasa()">🏠 Construir Casa</button>
+
+<script>
+let numeroCasas = 7;
+
+function construirCasa(){
+  numeroCasas = numeroCasas + 1;
+  const novaCasa = document.createElement("div");
+  novaCasa.className = "casa casa-" + numeroCasas;
+  novaCasa.innerHTML = '<div class="teto"></div><div class="porta"></div>';
+  document.body.appendChild(novaCasa);
+}
+</script>
+
+<style>
+#botaoConstruir{
+  position:fixed;
+  top:120px;
+  left:20px;
+  padding:15px;
+  font-size:18px;
+  background:#28a745;
+  color:white;
+  border:none;
+  border-radius:10px;
+}
+.casa-8{left:1240px}
+.casa-9{left:1410px}
+.casa-10{left:1580px}
+</style>
+  <button id="botaoConstruir" onclick="construirCasa()">🏠 Construir Casa</button>
+
+<script>
+let numeroCasas = 7;
+
+function construirCasa(){
+  numeroCasas = numeroCasas + 1;
+  const novaCasa = document.createElement("div");
+  novaCasa.className = "casa casa-" + numeroCasas;
+  novaCasa.innerHTML = '<div class="teto"></div><div class="porta"></div>';
+  document.body.appendChild(novaCasa);
+}
+</script>
+
+<style>
+#botaoConstruir{
+  position:fixed;
+  top:120px;
+  left:20px;
+  padding:15px;
+  font-size:18px;
+  background:#28a745;
+  color:white;
+  border:none;
+  border-radius:10px;
+}
+.casa-8{left:1240px}
+.casa-9{left:1410px}
+.casa-10{left:1580px}
+</style>
   
 </body>
