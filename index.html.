@@ -203,5 +203,16 @@ window.addEventListener("resize",()=>{
   renderer.setSize(window.innerWidth,window.innerHeight);
 });
 </script>
+<div class="chao"></div>
+<div class="casa casa-1">
+  <div class="teto"></div>
+  <div class="porta"></div>
+</div>
+<style>
+.chao{position:absolute;bottom:0;left:0;width:100%;height:180px;background:#6abf6a}
+.casa{position:absolute;bottom:180px;left:100px;width:120px;height:90px;background:#DEB887}
+.teto{position:absolute;top:-50px;left:-10px;width:0;height:0;border-left:70px solid transparent;border-right:70px solid transparent;border-bottom:50px solid #8B4513}
+.porta{position:absolute;bottom:0;left:45px;width:30px;height:45px;background:#8B4513;border-radius:3px 3px 0 0}
+</style>
+
 </body>
-</html>
